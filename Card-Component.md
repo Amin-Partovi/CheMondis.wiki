@@ -17,9 +17,7 @@ interface Props {
  
   imageSrc?: string;  
  
-}  
-
-`
+}`
 
 
 color and withAvatar and imageSrc are optional props because when we use card component as Photo component it does not contain Avatar component and its required data
