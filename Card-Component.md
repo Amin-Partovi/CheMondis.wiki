@@ -15,7 +15,8 @@
 color and withAvatar and imageSrc are optional props because when we use card component as Photo component it does not contain Avatar component and its required data
 
 here Card is used as Album Card:  
-[![HYGnMHN.png](https://iili.io/HYGnMHN.png)](https://freeimage.host/)
+[![HYGnMHN.png](https://iili.io/HYGnMHN.png)](https://freeimage.host/)  
+
 ` data.map((item: AlbumData) => (
             <Card
               data={item}
