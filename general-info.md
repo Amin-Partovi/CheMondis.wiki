@@ -1,5 +1,5 @@
 
-### This Project is written by React library.
+### This Project is written by React library and Redux and Redux Toolkit used for state management.
 
 JSONPlaceholder API used to fetch data  
 
