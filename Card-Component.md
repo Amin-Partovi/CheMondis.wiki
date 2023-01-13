@@ -1,5 +1,5 @@
 
-## Card is a general component and it is specialized to build Album and Photo Cards
+### Card is a general component and it is specialized to build Album and Photo Cards
 > the interface shows the necessary props  
 
 `interface Props {
