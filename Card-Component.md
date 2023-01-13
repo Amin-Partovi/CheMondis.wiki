@@ -4,7 +4,6 @@
 
 `interface Props {
   data: AlbumData | PhotoData;  
-
   user: Partial<UserData>;
   color?: string;
   onClick: (data: AlbumData | PhotoData, userData: Partial<UserData>) => void;
