@@ -13,3 +13,25 @@
 
 
 color and withAvatar and imageSrc are optional props because when we use card component as Photo component it does not contain Avatar component and its required data
+
+here Card is used as Album Card:  
+` data.map((item: AlbumData) => (
+            <Card
+              data={item}
+              user={usersData[item.userId]?.user}
+              color={usersData[item.userId]?.color}
+              key={item.id}
+              onClick={handleClick}
+              withAvatar={true}
+            />
+          ))`  
+here Card is used as Photo Card:  
+`data.map((item: PhotoData) => (
+          <Card
+            data={item}
+            onClick={() => handleClick(item)}
+            key={item.id}
+            user={user}
+            imageSrc={item.thumbnailUrl}
+          />
+        ))`
