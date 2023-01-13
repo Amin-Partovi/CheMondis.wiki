@@ -3,11 +3,11 @@ here is the custom types used in the project
 
 `type ApiLoading = "idle" | "pending" | "succeeded" | "failed";`  
 
-`interface AlbumData {
-  userId: number;
-  id: number;
-  title: string;
-}`  
+    `interface AlbumData {
+      userId: number;
+      id: number;
+      title: string;
+    }`  
 
 `interface PhotoData {
   albumId: number;
