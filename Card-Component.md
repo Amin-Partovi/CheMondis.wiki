@@ -28,6 +28,8 @@ here Card is used as Album Card:
             />
           ))`  
 here Card is used as Photo Card:  
+[![HYGxfEb.png](https://iili.io/HYGxfEb.png)](https://freeimage.host/)  
+
 `data.map((item: PhotoData) => (
           <Card
             data={item}
