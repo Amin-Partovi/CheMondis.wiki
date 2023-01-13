@@ -1,4 +1,4 @@
-### Modal
+## Modal
 ### modal component is a window that appears in front of app content  
 
 Modal component is created based on Dialog MU component  
