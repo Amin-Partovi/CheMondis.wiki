@@ -2,7 +2,7 @@
 ## # The Card component is used to show both Album and Photo
 > the interface shows the necessary props 
 `
-interface Props { 
+interface Props {  
   data: AlbumData | PhotoData; 
   user: Partial<UserData>; 
   color?: string; 
