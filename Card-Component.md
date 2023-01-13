@@ -1,5 +1,5 @@
 
-## The Card component is used to show both Album and Photo
+## Card is a general component and it is specialized to build Album and Photo Cards
 > the interface shows the necessary props  
 
 `interface Props {
